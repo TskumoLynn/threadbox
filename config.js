@@ -1,0 +1,1 @@
+window.THREADBOX_CONFIG = { url: 'https://YOUR-PROJECT.supabase.co', key: 'YOUR-PUBLISHABLE-KEY' };
